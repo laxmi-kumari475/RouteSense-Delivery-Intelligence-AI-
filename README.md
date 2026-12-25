@@ -94,18 +94,18 @@ Analysis was performed on 90 completed deliveries.
 ```text
 RouteSense-Delivery-Intelligence-AI/
 │
-├── data/
-│   ├── deliveries_original.csv
-│   └── processed/
-│       └── deliveries_cleaned.csv
-│
-├── notebooks/
-│   └── RouteSense_L0_Analysis.ipynb
-│
-├── output/
-│   └── missing_values_report.csv
-│
-└── README.md
+└── RouteSense_AI_Project/
+    │
+    ├── data/
+    │   ├── deliveries_original.csv
+    │   └── processed/
+    │       └── deliveries_cleaned.csv
+    │
+    ├── notebooks/
+    │   └── RouteSense_L0_Analysis.ipynb
+    │
+    └── output/
+        └── missing_values_report.csv
 ```
 
 ## 🚀 Future Scope
