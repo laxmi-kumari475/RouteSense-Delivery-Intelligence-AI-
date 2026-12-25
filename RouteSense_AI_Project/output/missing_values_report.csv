@@ -1,0 +1,13 @@
+Column,Missing_Values
+delivery_id,0
+area,0
+delivery_method,0
+pickup_datetime,0
+distance_km,0
+first_eta_min,0
+revised_eta_min,81
+actual_delivery_duration_min,30
+actual_delivery_datetime,30
+delivery_status,0
+estimate_basis,0
+data_source,0
